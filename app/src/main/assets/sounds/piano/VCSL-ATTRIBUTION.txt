@@ -1,0 +1,13 @@
+Versilian Community Sample Library — Versilian Studios LLC
+Creative Commons CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+https://github.com/sgossner/VCSL/tree/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers
+
+Steinway B: close microphone, NoSus, vl3 rr1.
+Kawai grand: Sustains, v2 rr1, Player.
+Knight upright: Sustains, vl2 rr1, Player.
+
+These are the same processed recordings used in the Smartype Piano tone
+comparison preview. Adaptations include single-channel conversion, trimming,
+equal-temperament calibration at A4 = 440 Hz, level matching, and MP3 encoding.
+Filenames are the MIDI root pitches.

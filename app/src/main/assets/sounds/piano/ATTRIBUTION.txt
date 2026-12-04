@@ -1,0 +1,10 @@
+Salamander Grand Piano V3 — Alexander Holm
+Yamaha C5 recordings, velocity layer 8
+https://github.com/sfzinstruments/SalamanderGrandPiano
+FLAC source files: https://github.com/studiorack/salamander-grand-piano/tree/master/Samples
+Creative Commons Attribution 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+
+Adapted for Smartype Piano. The recordings are single-channel, trimmed,
+level-adjusted, faded, resampled and tuned to A4 = 440 Hz in equal temperament.
+The filenames are the MIDI note numbers of the recorded pitches.

@@ -1,0 +1,5 @@
+<resources>
+    <style name="PianoTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">#182721</item>
+    </style>
+</resources>

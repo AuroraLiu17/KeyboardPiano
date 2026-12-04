@@ -1,0 +1,28 @@
+app:
+  id: "7714679666195513380"
+  name: "键盘成琴"
+  slogan: "让 Smartype 实体键盘成为你的空间钢琴"
+  description: "把手放在 Smartype 实体键盘上，跟随琴谱和发光的键位提示弹奏。进入沉浸练习室选曲，可以按小节练习、听示范、放慢难点，也可以录下演奏并回放。"
+  tags: [ "教育学习" ]
+  category: application
+  icon: assets/icon.jpg
+  landscape: assets/landscape.jpg
+  detail_images:
+    - assets/detail-1.jpg
+    - assets/detail-2.jpg
+    - assets/detail-3.jpg
+    - assets/detail-4.jpg
+  videos:
+    - file: assets/demo.mp4
+      cover: assets/demo-cover.jpg
+version:
+  name: "V1.0.0"
+  notes: "首次发布，提供琴谱与键位提示、分段跟练、演奏录制与回放。"
+build:
+  repo_url: "https://github.com/AuroraLiu17/KeyboardPiano"
+  repo_visibility: public
+  tech_stack: android_spatial
+  ai_tool: "Codex CLI"
+  ai_model: "GPT-6"
+  features: [ hand_tracking ]
+  teammates: []
